@@ -25,7 +25,7 @@ import android.widget.ScrollView
 import android.widget.Switch
 import android.widget.TextView
 
-/** 狀態＋設定頁（字串在 res/values*，英文預設、繁中 values-zh-rTW）。
+/** 狀態＋設定頁（字串在 res/values*，英文預設、繁中 values-zh-rTW、簡中 values-zh-rCN）。
  *  上：（Play 版）一次性設定＝內建 ADB 引導；狀態卡（分流中／等音樂／沒在跑，顏色跟著變）＋啟動／停止；
  *  ① 必要設定（fdroid 版）：Shizuku、音量鍵（無障礙）；
  *  ② 客製化：簡單／自訂模式、（簡單模式）選音樂 App、（自訂模式）每個 App 選輸出、每個 App 的音量、開影片不打斷音樂、按麥克風時不暫停音樂；

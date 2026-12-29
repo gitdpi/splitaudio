@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Play flavor only: built-in ADB setup (pairing, notifications, licenses). Shared strings live in src/main. -->
+    <string name="sec_setup">一次性设置</string>
+    <string name="setup_done_title">设置完成 ✓</string>
+    <string name="setup_done_d">之后重启手机，只要连上 Wi-Fi，SplitAudio 会自动重新连接。</string>
+    <string name="setup_redo">重新查看设置步骤</string>
+    <string name="chip_done">已完成 ✓</string>
+    <string name="chip_todo">待完成</string>
+    <string name="chip_next">下一步</string>
+    <string name="step1_title">开发者选项</string>
+    <string name="step1_d">设置 → 关于手机 → 连点「版本号」7 次，然后返回这里。</string>
+    <string name="btn_open_about">打开「关于手机」</string>
+    <string name="btn_open_dev">打开开发者选项</string>
+    <string name="step2_title">无线调试</string>
+    <string name="step2_d">先连接 Wi-Fi，再在开发者选项中开启「无线调试」（如提示「在此网络上始终允许」，请勾选）。</string>
+    <string name="btn_open_wd">打开无线调试</string>
+    <string name="need_wifi">尚未连接 Wi-Fi。</string>
+    <string name="step3_title">配对</string>
+    <string name="step3_d">点按「开始配对」，在无线调试页面点按「使用配对码配对设备」。通知栏会出现输入框：将 6 位配对码输入通知中（或输入到这里）。</string>
+    <string name="btn_pair">开始配对</string>
+    <string name="pair_code_hint">6 位配对码</string>
+    <string name="btn_pair_send">配对</string>
+    <string name="pair_wait">正在寻找配对窗口…（请点按「使用配对码配对设备」）</string>
+    <string name="pair_found">已找到配对窗口，请输入配对码。</string>
+    <string name="pair_busy">配对中…</string>
+    <string name="pair_ok">配对成功 ✓</string>
+    <string name="pair_fail">配对失败：%1$s</string>
+    <string name="pair_bad_code">配对码必须是 6 位数字。</string>
+    <string name="pair_no_dialog">请先点按「使用配对码配对设备」。</string>
+    <string name="step4_title">连接</string>
+    <string name="step4_d">配对后 App 会自动连接，并授予自己一项设置权限（以便重启后自动重新开启无线调试）。</string>
+    <string name="btn_connect">立即连接</string>
+    <string name="n_pair_title">SplitAudio 配对</string>
+    <string name="n_pair_wait">等待中：请在无线调试页面点按「使用配对码配对设备」。</string>
+    <string name="n_pair_enter">请输入配对窗口中显示的 6 位配对码。</string>
+    <string name="n_pair_label">配对码</string>
+    <string name="n_pair_action">输入配对码</string>
+    <string name="n_pair_busy">配对中…</string>
+    <string name="n_pair_ok">配对成功，正在完成设置…</string>
+    <string name="n_pair_fail">配对失败（%1$s）。请重新打开配对窗口。</string>
+    <string name="ch_pair">配对</string>
+    <string name="n_wd_title">请开启无线调试</string>
+    <string name="n_wd_text">SplitAudio 无法连接到本机的调试服务。请连接 Wi-Fi，并在开发者选项中开启「无线调试」。</string>
+    <string name="s_need_pair">请先在 App 中完成一次性设置</string>
+    <string name="s_no_adb">等待无线调试（请在 Wi-Fi 下开启）</string>
+    <string name="lic_title">开源许可证</string>
+    <string name="lic_btn">开源许可证</string>
+    <string name="sec_custom">自定义</string>
+    <string name="shz_hint">本机正在运行 Shizuku。如果你原本就使用它，可在此授权并跳过下面的步骤。</string>
+    <string name="btn_grant_shizuku">允许 Shizuku</string>
+</resources>

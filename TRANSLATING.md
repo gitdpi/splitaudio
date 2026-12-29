@@ -8,7 +8,7 @@ pick your language (or add a new one), translate string by string, and Weblate o
 The rest of this page is for people who prefer editing the files directly.
 
 SplitAudio is small (about 96 strings in `app/src/main/res/values/strings.xml`, plus about 48 more in `app/src/play/res/values/strings.xml`
-that only the Google Play build shows), so a full translation takes 15–30 minutes. Thank you for helping!
+that only the Google Play build shows), with Traditional Chinese (`values-zh-rTW`) and Simplified Chinese (`values-zh-rCN`) already included, so a full translation takes 15–30 minutes. Thank you for helping!
 
 ## Add a new language
 

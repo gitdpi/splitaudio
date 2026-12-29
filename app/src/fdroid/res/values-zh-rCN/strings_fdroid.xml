@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ft_open">功能列表与反馈</string>
+    <string name="ft_title">功能列表</string>
+    <string name="ft_intro">免费版的全部功能。试用后点按「能用」或「有问题」，会向项目发送一条很小的报告，帮助修复问题。简单模式：勾选的音乐 App 走蓝牙，其他 App 走手机扬声器。自定义模式：未加入分流列表（输出保持「默认」）的 App 不作处理，跟随系统。标星的两项是免费版亮点，其余功能照常可用。目前仅在 Xiaomi 15 上实测，请在你自己的手机上逐项反馈。</string>
+    <string name="ft_privacy">发送内容：你点按的功能及「能用／有问题」、App 版本、手机品牌和型号、系统版本（含 ROM 构建号），以及本 App 自身状态（分流是否运行、规则开关、模式、目标 App 数量、「暂停后保持分流」开关、通话／音频模式）。不包含音频内容、联系人、账号、蓝牙设备名称或其他 App 名称。</string>
+    <string name="ft_flagship">免费版亮点</string>
+    <string name="ft_hold_switch">暂停后保持分流</string>
+    <string name="ft_hold_switch_d">切换时会重启分流（会短暂静音）。</string>
+    <string name="ft_works">能用</string>
+    <string name="ft_problem">有问题</string>
+    <string name="ft_sent">已送达，谢谢！</string>
+    <string name="ft_queued">已保存在本机，尚未发送。下次打开本页时会重试（最多保留 3 天）。</string>
+    <string name="ft_throttled">短时间内反馈过多，本次未发送，请稍后再试。</string>
+    <string name="ft_failed">未发送，也未保存。</string>
+
+    <string name="ft_route_simple">简单模式</string>
+    <string name="ft_route_simple_d">你的音乐 App → 蓝牙，其他所有 App → 手机扬声器。</string>
+    <string name="ft_route_custom">自定义模式</string>
+    <string name="ft_route_custom_d">由你为每个 App 选择输出设备。</string>
+    <string name="ft_hold_pause">暂停后保持分流</string>
+    <string name="ft_hold_pause_d">音乐暂停时保持分流（连接外接输出设备时最长 2 小时），避免其他 App 跳到蓝牙。</string>
+    <string name="ft_app_volume">每个 App 单独调音量</string>
+    <string name="ft_app_volume_d">为单个 App 设置音量或将其静音。</string>
+    <string name="ft_dev_volume">输出设备音量</string>
+    <string name="ft_dev_volume_d">分别设置扬声器与蓝牙的音量。</string>
+    <string name="ft_vol_key">音量键</string>
+    <string name="ft_vol_key_d">音量键控制手机扬声器（无障碍服务）。</string>
+    <string name="ft_mic_keep">按麦克风时不暂停音乐</string>
+    <string name="ft_mic_keep_d">语音输入或语音助理不会让音乐长时间中断。</string>
+    <string name="ft_multi_focus">看视频不暂停音乐</string>
+    <string name="ft_multi_focus_d">让两个 App 可以同时播放声音。</string>
+    <string name="ft_feat_report">功能列表与逐项反馈</string>
+    <string name="ft_feat_report_d">即本页：一键告诉项目哪些功能能用、哪些有问题。</string>
+    <string name="ft_loop">所有反馈会汇总为公开的兼容性统计（仅包含反馈数、机型数与可用比例，不含单条反馈）；有新统计时会显示在这里。</string>
+    <string name="ft_health">%1$d 条反馈 · %2$d 种机型 · %3$d%% 能用</string>
+</resources>
